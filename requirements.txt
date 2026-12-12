@@ -1,0 +1,6 @@
+opencv-python
+ultralytics
+lap
+mysql-connector-python
+paho-mqtt>=2.0
+python-dotenv
