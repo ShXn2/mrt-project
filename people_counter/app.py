@@ -17,7 +17,7 @@ FONT = cv2.FONT_HERSHEY_SIMPLEX
 
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", default="data/IMG_3583.mp4", help="video file or camera index")
+    parser.add_argument("--source", default="0", help="video file or camera index")
     parser.add_argument("--model", default="models/yolov8n.pt", help="YOLO weights")
     parser.add_argument("--line-y", type=int, default=760, help="y position of the counting line, in pixels")
     parser.add_argument("--no-display", action="store_true", help="run without a preview window")

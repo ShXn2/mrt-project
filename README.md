@@ -16,14 +16,16 @@ Each person keeps a track ID between frames. When the centre of their box moves 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python -m people_counter.app
+python -m people_counter.app --source path/to/video.mp4
 ```
+
+The station videos used in development are not included, to protect the privacy of the people in them.
 
 Press `q` to stop. Options:
 
 | Option | Default | Meaning |
 |---|---|---|
-| `--source` | `data/IMG_3583.mp4` | Video file, or a camera index such as `0` |
+| `--source` | `0` | Camera index, or the path to a video file |
 | `--line-y` | `760` | Height of the counting line, in pixels |
 | `--model` | `models/yolov8n.pt` | YOLO weights |
 | `--no-display` | off | Run without the preview window |
@@ -45,7 +47,7 @@ people_counter/
   counter.py   line-crossing logic
   sinks.py     MySQL and MQTT outputs
 tests/         unit tests for the counting logic
-data/          sample videos and an example log
+data/          an example log
 models/        YOLOv8n weights
 ```
 
